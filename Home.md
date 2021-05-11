@@ -1,7 +1,7 @@
 A repository for test github features
 
 # Release info
-| version | updates |
-| --- | --- |
-| 1.0 | Initial version |
-| 1.1 | Print argument after hello world |
+| version | updates | commits |
+| --- | --- | --- |
+| 1.0 | Initial version | [V1.0 commits](https://github.com/ferrywu/hello-world/wiki/V1.0-commits) |
+| 1.1 | Print argument after hello world | [V1.1 commits](https://github.com/ferrywu/hello-world/wiki/V1.1-commits) |
