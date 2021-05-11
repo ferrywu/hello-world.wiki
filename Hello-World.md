@@ -1,7 +1,6 @@
-# Hello World
-
 A repository for test github features
 
+# Release info
 | version | updates |
 | --- | --- |
 | 1.0 | Initial version |
